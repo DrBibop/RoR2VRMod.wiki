@@ -1,7 +1,7 @@
 # Welcome to the Risk of Rain 2 VR API wiki!
 
 ## VR support for your custom character
-1. Setting up the unity project
+1. [Setting up the Unity project](https://github.com/DrBibop/RoR2VRMod/wiki/Setting-up-the-unity-project)
 2. Basic essentials for custom hands
 3. Importing the hands into the game
 4. Adapting abilities for VR and motion controls
