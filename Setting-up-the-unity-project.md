@@ -28,3 +28,5 @@ To install the browser, open the package manager with `Window > Package Manager`
 The devkit package contains necessary scripts and examples to help you work on your custom hands.
 
 Download the latest devkit package [here](https://github.com/DrBibop/RoR2VRMod/releases) and open it to import its content into your project.
+
+### Next step: [Basic essentials for custom hands](https://github.com/DrBibop/RoR2VRMod/wiki/Basic-essentials-for-custom-hands)
