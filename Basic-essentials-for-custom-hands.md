@@ -32,3 +32,6 @@ With your muzzles ready, return to the hand component and insert the appropriate
 With the basic steps done, you can drag your hand object into your project explorer to create a prefab. If you have two different hands, you can make your second one and make it a prefab too. If there are not too many differences, you can instead make a prefab variant of your first hand and change the hand type.
 
 ![](https://i.imgur.com/l8UjOjq.png)
+
+
+### Next step: [Importing the hands into the game](https://github.com/DrBibop/RoR2VRMod/wiki/Importing-the-hands-into-the-game)
