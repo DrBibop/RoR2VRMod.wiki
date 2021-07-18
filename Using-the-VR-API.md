@@ -17,7 +17,7 @@ This is the same as IsInVR() but also checks for MotionControls.enabled.
 
 
 ## Hands
-You can access the player's hands in the MotionControls class.In the hands, there are useful things you can access too.
+You can access the player's hands in the MotionControls class. In the hands, there are useful things you can access too.
 
 ### MotionControls.dominantHand / MotionControls.nonDominantHand
 These are the hands you will use the most. They can be either the left or right hand depending on the player's VR Mod configs.
