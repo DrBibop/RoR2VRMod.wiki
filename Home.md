@@ -4,5 +4,5 @@
 1. [Setting up the Unity project](https://github.com/DrBibop/RoR2VRMod/wiki/Setting-up-the-unity-project)
 2. [Basic essentials for custom hands](https://github.com/DrBibop/RoR2VRMod/wiki/Basic-essentials-for-custom-hands)
 3. [Importing the hands into the game](https://github.com/DrBibop/RoR2VRMod/wiki/Importing-the-hands-into-the-game)
-4. Adapting abilities for VR and motion controls
+4. [Using the VR API](https://github.com/DrBibop/RoR2VRMod/wiki/Using-the-VR-API)
 5. Extra features with the devkit
