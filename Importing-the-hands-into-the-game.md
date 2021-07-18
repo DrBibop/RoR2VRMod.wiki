@@ -66,3 +66,5 @@ namespace CustomVRCharacter
 ```
 
 You are now ready to build and try the mod for yourself! If you need to make some changes in Unity, simply rebuild the bundle, delete the one in your Resources folder and drag the new one in.
+
+### Next step: [Using the VR API](https://github.com/DrBibop/RoR2VRMod/wiki/Using-the-VR-API)
