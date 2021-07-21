@@ -57,3 +57,5 @@ If your character has a high-mobility skill with quick movements, it is strongly
 
 ### VR.PreventRendererDisable(string bodyName, string rendererObjectName)
 When playing in first person with the VR Mod, all renderers on the character get disabled for better visibility. You can prevent a certain renderer from being hidden by providing the body name and the name of the object containing said renderer.
+
+### Next step: [Extra features](https://github.com/DrBibop/RoR2VRMod/wiki/Extra-features)
