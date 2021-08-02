@@ -4,7 +4,7 @@ Now that the basics are covered, here are some useful features you might need:
 By default, the VR camera will be placed near the top of your characher's collider (the one in the body's root). If you prefer moving it somewhere else, you can add a new entry to your character model's child locator. Call it "VRCamera" and assign a transform to it. It is recommended to keep it off of animated body parts to prevent view bobbing.
 
 ## Quick animations with the SkillAnimationParameter component
-If you have an animator on your hand object, you can quickly decide when to play then using the SkillAnimationParameter component. Simply write the skill name which can be either the name written in the GenericSkill component or in the SkillDef. The "Force Skill Slot" field can be "None" as long as that skill can't be on different skill slots. You can then choose to activate a trigger when the skill is executed or toggle a boolean parameter when the skill is off cooldown. For any other more complex animations, they can be executed by code.
+If you have an animator on your hand object, you can quickly associate parameters to certain skills using the SkillAnimationParameter component. Simply write the skill name which can be either the name written in the GenericSkill component or in the SkillDef. The "Force Skill Slot" field can be "None" as long as that skill can't be on different skill slots. You can then choose to activate a trigger when the skill is executed or toggle a boolean parameter when the skill is off cooldown. For any other more complex animations, they can be executed by code.
 
 ![](https://i.imgur.com/pAAKFZV.png)
 
