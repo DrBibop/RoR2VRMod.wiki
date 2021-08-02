@@ -20,7 +20,8 @@ Once you have a resources file, you can click `Add Resource > Add existing file.
 
 ## Adding your hand prefabs with the VR API
 In order to interact with the VR mod, you need the VR API. To add the API as a dependency, add the following line above your mod class:
-`[BepInDependency("com.DrBibop.VRAPI")]`
+`[BepInDependency("com.DrBibop.VRAPI")]`.
+
 You can then add the VRAPI.dll file in your project dependencies.  You can easily access this file by downloading the mod manually and extract it. In the explorer, right click "Dependencies" and click "Add Project Reference..." which will allow you to browse for the VRAPI.dll file. You also need to import Unity's Asset Bundle Module which is located in your game's Managed folder.
 
 With your dependencies now ready, let's make sure the VR mod and motion controls are enabled for the user before loading the bundle and our prefabs. 
