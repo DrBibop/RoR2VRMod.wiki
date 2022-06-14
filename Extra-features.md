@@ -3,10 +3,17 @@ Now that the basics are covered, here are some useful features you might need:
 ## Custom camera placement
 By default, the VR camera will be placed near the top of your characher's collider (the one in the body's root). If you prefer moving it somewhere else, you can add a new entry to your character model's child locator. Call it "VRCamera" and assign a transform to it. It is recommended to keep it off of animated body parts to prevent view bobbing.
 
-## Quick animations with the SkillAnimationParameter component
-If you have an animator on your hand object, you can quickly associate parameters to certain skills using the SkillAnimationParameter component. Simply write the skill name which can be either the name written in the GenericSkill component or in the SkillDef. The "Force Skill Slot" field can be "None" as long as that skill can't be on different skill slots. You can then choose to activate a trigger when the skill is executed or toggle a boolean parameter when the skill is off cooldown. For any other more complex animations, they can be executed by code.
+## Quick animations with the SkillAnimationParameter and the EntityStateAnimationParameter components
+
+### SkillAnimationParameter
+If you have an animator on your hand object, you can quickly associate parameters to certain skills without writing any code using the SkillAnimationParameter component. Simply write the skill name which can be either the name written in the GenericSkill component or in the SkillDef. The "Force Skill Slot" field can be "None" as long as that skill can't be on different skill slots. Otherwise, you can specify which slot the skill needs to be. You can then choose to activate a trigger when the skill is executed or toggle a boolean parameter when the skill is off cooldown.
 
 ![](https://i.imgur.com/pAAKFZV.png)
+
+### EntityStateAnimationParameter
+The EntityStateAnimationParameter is a newly implemented component that works similarly to the SkillAnimationParameter component but depends on entity states instead of skills. You can specify a list of entity states by writing their class name. You can then choose to activate a trigger when one of the states are entered, activate a trigger when exited or toggle a boolean on while using one of the specified states.
+
+![](https://i.imgur.com/DEoMa95.png)
 
 ## Immersive melee with the MeleeSkill component
 Using melee attacks are a lot of fun when you're able to swing your controllers to activate them like the Mercenary. When adding the MeleeSkill component to your hand object, create a new object, place it at the tip of your melee weapon and drag it into your MeleeSkill component. Next, choose the speed in units per seconds needed for the tip to activate the melee skill. You can then add a skill name to the "ActivatedSkills" list and choose how long the simulated button press will last after the speed slows down.
