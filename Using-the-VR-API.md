@@ -55,6 +55,7 @@ This event is called when the character body first spawns and the associated han
 As shown on the previous page, this adds a prefab for the VR Mod to instantiate on the player's hands. Use this on your prefabs from your asset bundle you have prepared in Unity.
 
 ### MotionControls.AddHandSkin(ScriptableObject handSkinDef)
+If you don't have direct access to the hand prefab, you can add hand skins using this method. This only accepts scriptable objects of type HandSkinDef.
 
 ### MotionControls.AddSkillBindingOverride(string bodyName, SkillSlot dominantTrigger, SkillSlot nonDominantTrigger, SkillSlot nonDominantGrip, SkillSlot dominantGrip)
 If you feel like a certain skill would make more sense to use with a different button from the default on a certain character, you can customize the buttons associated to each skill slot.
