@@ -44,13 +44,20 @@ This is a quick way to access the animator on the hand object if there is one.
 ### GetMuzzleByIndex(int index)
 In case you have multiple muzzles apart from the primary one, you can use this method to get their transform.
 
+## Events
+
+### MotionControls.onHandPairSet
+This event is called when the character body first spawns and the associated hands are loaded in.
+
 ## Useful methods
 
 ### MotionControls.AddHandPrefab(GameObject handPrefab)
 As shown on the previous page, this adds a prefab for the VR Mod to instantiate on the player's hands. Use this on your prefabs from your asset bundle you have prepared in Unity.
 
-### MotionControls.AddSkillRemap(string bodyName, SkillSlot skill1, SkillSlot skill2)
-If you feel like a certain skill would make more sense to use with a different button from the default on a certain character, you can swap the button mapping between two skills.
+### MotionControls.AddHandSkin(ScriptableObject handSkinDef)
+
+### MotionControls.AddSkillBindingOverride(string bodyName, SkillSlot dominantTrigger, SkillSlot nonDominantTrigger, SkillSlot nonDominantGrip, SkillSlot dominantGrip)
+If you feel like a certain skill would make more sense to use with a different button from the default on a certain character, you can customize the buttons associated to each skill slot.
 
 ### VR.AddVignetteState(Type stateType)
 If your character has a high-mobility skill with quick movements, it is strongly recommended to make it use the confort vignette. Simply send the type of your EntityState using typeof(YourStateClass) and a black vignette will create a tunnel vision effect whenever this state is running. Even if you don't enjoy the vignette or don't get motion sick, some players prefer having the vignette during those kinds of skills. The vignette won't appear if the player chooses so in their configs.
