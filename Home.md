@@ -6,3 +6,6 @@
 3. [Importing the hands into the game](https://github.com/DrBibop/RoR2VRMod/wiki/Importing-the-hands-into-the-game)
 4. [Using the VR API](https://github.com/DrBibop/RoR2VRMod/wiki/Using-the-VR-API)
 5. [Extra features](https://github.com/DrBibop/RoR2VRMod/wiki/Extra-features)
+
+## Other pages
+* [Custom hand skin](https://github.com/DrBibop/RoR2VRMod/wiki/Custom-hand-skin)
