@@ -11,7 +11,7 @@ If you have an animator on your hand object, you can quickly associate parameter
 ![](https://i.imgur.com/pAAKFZV.png)
 
 ### EntityStateAnimationParameter
-The EntityStateAnimationParameter is a newly implemented component that works similarly to the SkillAnimationParameter component but depends on entity states instead of skills. You can specify a list of entity states by writing their class name. You can then choose to activate a trigger when one of the states are entered, activate a trigger when exited or toggle a boolean on while using one of the specified states.
+The EntityStateAnimationParameter is a newly implemented component that works similarly to the SkillAnimationParameter component but depends on entity states instead of skills. You can specify a list of entity states by writing their class name. You can then choose to activate a trigger when one of the states is entered, activate a trigger when exited or toggle a boolean on while using one of the specified states.
 
 ![](https://i.imgur.com/DEoMa95.png)
 
