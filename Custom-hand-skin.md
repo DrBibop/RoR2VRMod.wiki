@@ -66,7 +66,7 @@ Here are the different properties you will find in a HandSkinDef:
 </details>
 
 ## Importing the skins into the game
-If you have access to the custom hands prefabs of the character, you can add your HandSkinDefs in the `Skins` field in the Hand component. Otherwise, you can use this [guide](https://github.com/DrBibop/RoR2VRMod/wiki/Importing-the-hands-into-the-game), but instead of adding hand prefabs to the asset bundle, add you HandSkinDefs. For the code at the end, the type of asset to load is `ScriptableObject` and the method to use to add your skins is `MotionControls.AddHandPrefab`. Your code should look something like this:
+If you have access to the custom hands prefabs of the character, you can add your HandSkinDefs in the `Skins` field in the Hand component. Otherwise, you can use this [guide](https://github.com/DrBibop/RoR2VRMod/wiki/Importing-the-hands-into-the-game), but instead of adding hand prefabs to the asset bundle, add you HandSkinDefs. For the code at the end, the type of asset to load is `ScriptableObject` and the method to use to add your skins is `MotionControls.AddHandSkin`. Your code should look something like this:
 
 ```cs
 using BepInEx;
