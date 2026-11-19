@@ -1,13 +1,13 @@
-### You need Unity 2019.4.26 to mod Risk of Rain 2! Go to [Unity's download archive](https://unity3d.com/get-unity/download/archive) to download it.
+### You need Unity 2021.3.45f2 to mod Risk of Rain 2! Go to [Unity's download archive](https://unity3d.com/get-unity/download/archive) to download it.
 
 In order to start working on custom hands, you will need to:
-1. Create a 3D Unity project with version 2019.4.26f1
+1. Create a 3D Unity project with version 2021.3.45f2
 2. Install ThunderKit into your project
 3. Install the Asset Bundle Browser
 4. Import the VR devkit package
 
 ## Create your project
-In Unity Hub, click on the arrow next to the "New" button and select 2019.4.26f1.
+In Unity Hub, click on the arrow next to the "New" button and select 2021.3.45f2.
 
 Give your project a name and a location. Make sure to select the 3D template, then press the "Create" button.
 
